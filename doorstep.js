@@ -6,7 +6,8 @@ const server = http.createServer(async (req, res) => {
 
        if (req.method === 'GET' && req.url === '/api') {
          const response = {
-           "This is for the web API, this specific link does nothing on it's own"
+           "discord-invite": "https://creepergtag.github.io/links/discord",
+           "msg": `This is an api for my website used to fetch content`
          };
 
         res.writeHead(200, { "Content-Type": "application/json" });
